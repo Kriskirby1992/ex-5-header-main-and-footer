@@ -1,0 +1,44 @@
+html {
+    background-color: rgb(212, 255, 149);
+    font-family: "Cascadia Mono", sans-serif;
+}
+
+body, h1, h2, h3, p, ul {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0px;
+}
+
+.main, .header, .footer, .main2, .header2, .footer2{
+    padding: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.header{
+    background-color: rgb(255, 52, 106);
+}
+
+.main {
+    background-color: rgb(234, 114, 142);
+}
+
+.footer {
+    background-color: rgb(176, 73, 89);
+}
+
+.header2 {
+    background-color: rgb(12, 251, 255);
+}
+
+.main2 {
+    background-color: rgb(186, 244, 250);
+}
+
+.footer2 {
+    background-color: rgb(73, 174, 176);
+}
